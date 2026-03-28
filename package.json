@@ -129,7 +129,7 @@
     "zone.js": "^0.9.1"
   },
   "devDependencies": {
-    "@angular-devkit/build-angular": "^0.803.3",
+    "@angular-devkit/build-angular": "^21.2.5",
     "@angular-devkit/build-ng-packagr": "~0.803.3",
     "@angular/cli": "8.3.3",
     "@angular/compiler-cli": "8.2.4",
@@ -151,7 +151,7 @@
     "cypress-image-snapshot": "^3.0.0",
     "dotenv": "6.2.0",
     "eslint": "^5.12.1",
-    "firebase-tools": "^6.3.0",
+    "firebase-tools": "^15.12.0",
     "github-api": "^3.0.0",
     "gomoku-tools": "^0.1.0",
     "jasmine-core": "~3.3.0",
